@@ -1,0 +1,12 @@
+html {
+  text-align: center;
+  background-color: black;
+  color: white;
+}
+body {
+  margin-top: 200px;
+}
+.icons {
+  display: flex;
+  flex-direction: column;
+}
